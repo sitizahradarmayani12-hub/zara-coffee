@@ -1,0 +1,70 @@
+/* ==================================================
+   1. RESET & FONT
+   ================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+body { background:#080808; color:white; overflow-x:hidden; }
+img { max-width: 100%; height: auto; display: block; border-radius: 15px; }
+
+/* ==================================================
+   2. HEADER & FOOTER
+   ================================================== */
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:rgba(15,15,15,0.95); position:sticky; top:0; z-index:1000; border-bottom:1px solid #222; }
+.logo { font-size:32px; font-weight:700; color:#d4a373; }
+nav a { text-decoration:none; color:white; margin-left:25px; transition:0.3s; }
+nav a:hover { color:#d4a373; }
+footer { text-align:center; padding:40px; color:#666; border-top:1px solid #222; margin-top:50px; }
+
+/* ==================================================
+   3. KARTU ELEGAN (HOME & PROFIL)
+   ================================================== */
+.tentang-card, .info-card, .owner-card, .kontak-card, .menu-card { 
+    background: #121212; 
+    padding: 35px; 
+    border-radius: 25px; 
+    border: 1px solid #222; 
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1, h2 { color: #d4a373; margin-bottom: 15px; }
+p { color: #ccc; line-height: 1.8; margin-bottom: 15px; }
+
+/* ==================================================
+   4. PROFIL KHUSUS (ESTETIK)
+   ================================================== */
+.owner-section { padding: 60px 20px; display: flex; justify-content: center; }
+.owner-card { max-width: 600px; text-align: center; }
+
+.owner-photo {
+    width: 130px !important; height: 130px !important;
+    border-radius: 50% !important; object-fit: cover !important;
+    margin: 0 auto 20px auto; border: 4px solid #d4a373;
+}
+
+.owner-academic-box {
+    background: #1a1a1a; padding: 20px; border-radius: 15px;
+    text-align: left; margin: 20px 0; border-left: 5px solid #d4a373;
+}
+.owner-academic-box p { margin: 8px 0; font-size: 14px; color: #eee; }
+.owner-academic-box strong { color: #d4a373; display: inline-block; width: 130px; }
+
+/* ==================================================
+   5. GRID (MENU, GALERI, INFO)
+   ================================================== */
+.info-home, .menu-container, .galeri-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; padding: 50px; max-width: 1200px; margin: 0 auto;
+}
+
+.menu-card img, .galeri-card img { height: 200px; object-fit: cover; margin-bottom: 15px; }
+
+/* ==================================================
+   6. RESPONSIVE
+   ================================================== */
+@media(max-width:768px){
+    header { flex-direction:column; gap:15px; }
+    .info-home, .menu-container, .galeri-container { padding: 20px; }
+}
